@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SKY PET</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="gameCanvas" aria-label="SKY PET 게임 화면"></canvas>
+
+  <!-- 시작 화면 (READY) -->
+  <div id="startScreen" class="overlay">
+    <div class="card">
+      <h1 class="game-title">SKY PET</h1>
+      <p class="guide-text">클릭·터치·스페이스바를 누르고 있으면 상승하고,<br />놓으면 중력에 의해 부드럽게 하강합니다!</p>
+      <p class="best-badge">최고 점수 <span id="startBestScore">0</span></p>
+      <button id="startButton" class="btn btn-primary" type="button">START GAME</button>
+    </div>
+  </div>
+
+  <!-- 게임 오버 화면 (GAMEOVER) -->
+  <div id="gameOverScreen" class="overlay hidden">
+    <div class="card">
+      <h2 class="gameover-title">GAME OVER</h2>
+      <div class="score-panel">
+        <div class="score-row">
+          <span class="score-label">이번 점수</span>
+          <span id="finalScore" class="score-value">0</span>
+        </div>
+        <div class="score-row">
+          <span class="score-label">최고 점수</span>
+          <span id="finalBestScore" class="score-value">0</span>
+        </div>
+      </div>
+      <div class="button-group">
+        <button id="restartButton" class="btn btn-primary" type="button">다시 도전하기</button>
+        <button id="homeButton" class="btn btn-secondary" type="button">처음 화면으로 돌아가기</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
